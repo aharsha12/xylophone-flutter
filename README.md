@@ -1,27 +1,57 @@
-![App Brewery Banner](https://github.com/londonappbrewery/Images/blob/master/AppBreweryBanner.png)
+# Xylophone Flutter
 
+A simple Flutter application that plays musical notes when the user taps the colored keys of a virtual xylophone. This project is typically used as a beginner-friendly example in the Flutter ecosystem.
 
-# Xylophone 🎹
+## 🚀 Features
 
-## Our Goal
+- Play sound files associated with different notes
+- Colorful, responsive UI with tappable keys
+- Cross-platform support (iOS and Android)
 
-In this tutorial we will be diving into more Dart programming concepts and learning how to use open source Flutter packages. By the end of this module, you should be comfortable using Flutter packages and building repeated widgets.
+## 🛠️ Getting Started
 
+### Prerequisites
 
-## What you will create
+- Flutter SDK installed (see [flutter.dev](https://flutter.dev))
+- A device or emulator for iOS/Android
 
-We’re going to make a music app that plays Xylophone sounds. For every Beethoven out there, this will let you unleash your musical talent where ever you are. 
+### Installing
 
-![Finished App](https://github.com/londonappbrewery/Images/blob/master/xylophone-flutter.png)
+1. Clone the repository:
 
-## What you will learn
+   ```bash
+   git clone https://github.com/yourusername/xylophone-flutter.git
+   cd xylophone-flutter
+   ```
 
-- How to incorporate open source libraries of code into your project using Flutter Packages.
-- How to play sound on both iOS and Android.
-- How to generate repeated user interface Widgets.
-- How to use Dart functions that can take input arguments as well as return an output.
-- Dart arrow syntax for writing one line functions.
+2. Fetch dependencies:
 
->This is a companion project to The App Brewery's Complete Flutter Development Bootcamp, check out the full course at [www.appbrewery.co](https://www.appbrewery.co/)
+   ```bash
+   flutter pub get
+   ```
 
-![End Banner](https://github.com/londonappbrewery/Images/blob/master/readme-end-banner.png)
+3. Run the app:
+
+   ```bash
+   flutter run
+   ```
+
+## 🧩 Project Structure
+
+- `lib/`: Dart source code
+  - `main.dart`: Entry point
+  - `widget/`: UI components (e.g., `bottom.dart`)
+- `assets/`: Audio files and other resources
+- `android/`, `ios/`: Platform-specific configurations
+
+## 📁 Assets
+
+Audio files are stored in `assets/` and referenced in `pubspec.yaml` under the `assets:` section. Ensure these are included when building your app.
+
+## 📝 License
+
+This project is open source and available under the [MIT License](LICENSE).
+
+---
+
+*Created with ❤ as an educational Flutter example.*
